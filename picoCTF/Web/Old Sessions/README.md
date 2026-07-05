@@ -22,7 +22,7 @@ A challenge by "**David Gaviria**" for understanding the value of timed sessions
 3. add `/sessions` at end of challenge url e.g. `http://dolphin-cove.picoctf.net:57145/sessions`
 4. now there we can see the session for admin and copy the session id
 
-![sessions](./screenshoots/sessions.png)
+![sessions](./screenshots/sessions.png)
 
 5. open the browser's web inspector and go to `Storage` tab then cookies and there we can see the a session named `session`
 6. then doubble click on the session's value to edit it, select all and paste the new one (from admin).
